@@ -84,7 +84,7 @@ export default {
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
-        serif: ["var(--font-serif)"],
+        urdu: ["var(--font-urdu)"],
         mono: ["var(--font-mono)"],
       },
       keyframes: {
